@@ -1,12 +1,12 @@
 {
-  "name": "oil-drop",
-  "short_name": "oil-drop",
+  "name": "Liquid Drop Timer",
+  "short_name": "Oil Drop",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f5f3ec",
-  "theme_color": "#f5f3ec",
+  "background_color": "#cbc6bc",
+  "theme_color": "#cbc6bc",
   "icons": [
     {
       "src": "./icons/app-192.png",
