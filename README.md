@@ -3,8 +3,8 @@
 A tactile, full-screen reversible acrylic oil-and-water droplet desk object (Liquid Motion Bubbler) for phones, tablets, and desktop browsers. Swipe up or down on the crystal-clear acrylic block (or double-tap / press `Space` or `F`) to turn it 180° at any moment—even mid-drop—and watch translucent jewel oil droplets stretch, pinch off, bounce onto clear stepped ramps, coalesce, and settle quietly into the bottom pool.
 
 - **Zero clutter**: No floating buttons, countdown digits, or engineering sliders on the stage. The top bar gently fades away while you watch; tap empty background space (or press `Tab`, `Esc`, or `?`) anytime to bring it back.
-- **Desktop shortcuts**: Press `Space` or `F` to flip 180°, `1`–`3` to switch oil jewel palettes (Amber & Sea, Emerald, Ruby), `M` to toggle droplet resonance sound, `?` for Help, and `Ctrl+S` / `⌘S` to download the standalone offline HTML file.
-- **100% offline & private**: Zero external runtime CDNs, images, or audio files. Only your language, oil color, and sound preferences are stored locally in `localStorage`.
+- **Desktop shortcuts & real-photo backdrop**: Press `Space` or `F` to flip 180°, `1`–`3` to switch oil jewel palettes (Amber & Sea, Emerald, Ruby), `M` to toggle droplet resonance sound, `?` for Help (where you can also import/drop/paste a real desk photo with optical acrylic & droplet refraction, colored caustic shadow catching, depth-of-field blur, and lockable framing), and `Ctrl+S` / `⌘S` to download the standalone offline HTML file.
+- **100% offline & private**: Zero external runtime CDNs, images, or audio files. Only your language, oil color, sound preferences, and optional custom backdrop photos are stored locally in your browser.
 
 ## Page views
 
@@ -20,7 +20,7 @@ With the page focused, use Ctrl+S, ⌘S or **? → Download offline HTML**. Open
 
 For iPhone and iPad, use Safari’s Share menu and Add to Home Screen. For Android phones and tablets, open Chrome’s menu and choose Install or Add to Home screen. Launch once online to cache the app.
 
-Automatic uses the browser’s primary language or English if unsupported. Choose from 18 languages. Only language, oil color, and droplet-sound preferences are saved locally.
+Automatic uses the browser’s primary language or English if unsupported. Choose from 18 languages. Only language, oil color, droplet-sound preferences, and optional custom backdrop photos are saved locally.
 
 ## Version history
 

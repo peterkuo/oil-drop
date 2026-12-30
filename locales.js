@@ -53,7 +53,7 @@ const messages = {
     "fullscreenEnter": "Full screen",
     "fullscreenExit": "Exit full screen",
     "guideTitle": "How to interact",
-    "guideBody": "Drag the acrylic block up or down (or double-tap it) to turn it 180° at any moment—even mid-drop—and watch viscous oil droplets stretch, detach, glide down the ramps, and coalesce. Tap the block gently to ripple the oil, or tap empty space to show or hide the top bar.",
+    "guideBody": "Drag the acrylic block up or down (or double-tap it) to turn it 180° at any moment—even mid-drop—and watch viscous oil droplets stretch, detach, glide down the ramps, and coalesce. You can also import a real photo as the backdrop here (or drag and drop / paste an image), align desk framing and depth-of-field blur, and lock it in place. Tap the block gently to ripple the oil, or tap empty space to show or hide the top bar.",
     "audioHint": "On phones and tablets, turn off Silent mode to hear soft droplet resonance. Keys: Space or F flips 180°, 1–3 switches oil colors, M toggles sound.",
     "shareText": "Liquid Drop Timer — flip a crystal-clear acrylic oil-and-water block 180° and watch jewel droplets stretch and glide."
   },
@@ -109,7 +109,7 @@ const messages = {
     "fullscreenEnter": "全螢幕沉浸",
     "fullscreenExit": "退出全螢幕",
     "guideTitle": "把玩方式",
-    "guideBody": "上下拖曳或雙擊壓克力磚，隨時可將整座液滴磚正反翻轉 180°（滴落半途翻轉也會自然逆流），靜看油滴拉絲脫離、沿透明斜坡滾滑與融合。輕觸壓克力磚可激起微小漣漪；輕點空白背景可喚回或隱藏頂列。",
+    "guideBody": "上下拖曳或雙擊壓克力磚，隨時可將整座液滴磚正反翻轉 180°（滴落半途翻轉也會自然逆流），靜看油滴拉絲脫離、沿透明斜坡滾滑與融合。亦可在說明選單匯入實景照片當背景（支援拖放或貼上圖片），透過「調整構圖」對齊桌面位置與景深柔焦後鎖定，讓液滴磚自然融入真實環境。輕觸壓克力磚可激起微小漣漪；輕點空白背景可喚回或隱藏頂列。",
     "audioHint": "手機與平板請關閉實體靜音鍵以聽見溫潤水滴聲。鍵盤：空白鍵或 F 翻轉、1–3 切換油色、M 切換靜音。",
     "shareText": "油水滴 — 隨時正反翻轉晶瑩壓克力液滴磚，靜看雙色寶石油滴拉絲滑落。"
   },
@@ -165,7 +165,7 @@ const messages = {
     "fullscreenEnter": "全屏沉浸",
     "fullscreenExit": "退出全屏",
     "guideTitle": "把玩方式",
-    "guideBody": "上下拖拽或双击亚克力砖，随时可将整座液滴砖正反翻转 180°（滴落半途翻转也会自然逆流），静看油滴拉丝脱离、沿透明斜坡滚滑与融合。轻触亚克力砖可激起微小涟漪；轻点空白处可唤回或隐藏顶栏。",
+    "guideBody": "上下拖拽或双击亚克力砖，随时可将整座液滴砖正反翻转 180°（滴落半途翻转也会自然逆流），静看油滴拉丝脱离、沿透明斜坡滚滑与融合。亦可在说明菜单导入实景照片作为背景（支持拖放或粘贴图片），通过“调整构图”对齐桌面位置与景深柔焦后锁定，让液滴砖自然融入真实环境。轻触亚克力砖可激起微小涟漪；轻点空白处可唤回或隐藏顶栏。",
     "audioHint": "手机与平板请关闭实体静音键以听见温润水滴声。键盘：空格键或 F 翻转、1–3 切换油色、M 切换静音。",
     "shareText": "油水滴 — 随时正反翻转晶莹亚克力液滴砖，静看双色宝石油滴拉丝滑落。"
   },
@@ -221,7 +221,7 @@ const messages = {
     "fullscreenEnter": "全画面表示",
     "fullscreenExit": "全画面を終了",
     "guideTitle": "遊び方",
-    "guideBody": "アクリルブロックを上下にドラッグ（またはダブルタップ）すると、途中でもいつでも180°反転し、オイルの雫が糸を引いて離れ、スロープを滑り落ちて溶け合います。軽く触れると揺らぎが生まれ、余白をタップすると上部バーを切り替えられます。",
+    "guideBody": "アクリルブロックを上下にドラッグ（またはダブルタップ）すると、途中でもいつでも180°反転し、オイルの雫が糸を引いて離れ、スロープを滑り落ちて溶け合います。このメニューから実景写真を背景に読み込むこともでき（画像のドラッグ＆ドロップや貼り付けにも対応）、「構図を調整」で机の位置と背景ぼかしを合わせて固定できます。軽く触れると揺らぎが生まれ、余白をタップすると上部バーを切り替えられます。",
     "audioHint": "スマートフォンではマナーモードを解除すると柔らかな水滴音が鳴ります。キー：Space / F で反転、1〜3 で色切替、M で消音。",
     "shareText": "オイルモーション — 透明アクリルの中で宝石のようなオイル滴が滑り落ちる、上下反転リキッドタイマー。"
   },
@@ -277,7 +277,7 @@ const messages = {
     "fullscreenEnter": "전체 화면",
     "fullscreenExit": "전체 화면 종료",
     "guideTitle": "조작 방법",
-    "guideBody": "아크릴 블록을 위아래로 드래그하거나 두 번 탭하면 떨어지는 도중에도 언제든 180° 뒤집혀 오일 방울이 늘어나고 경사로를 따라 굴러 합쳐집니다. 가볍게 터치해 잔물결을 만들고, 빈 배경을 탭해 상단 바를 표시하거나 숨기세요.",
+    "guideBody": "아크릴 블록을 위아래로 드래그하거나 두 번 탭하면 떨어지는 도중에도 언제든 180° 뒤집혀 오일 방울이 늘어나고 경사로를 따라 굴러 합쳐집니다. 도움말 메뉴에서 실제 사진을 배경으로 불러오고(드래그 앤 드롭·붙여넣기 지원) 구도와 배경 흐림을 책상에 맞춰 잠글 수도 있습니다. 가볍게 터치해 잔물결을 만들고, 빈 배경을 탭해 상단 바를 표시하거나 숨기세요.",
     "audioHint": "휴대폰과 태블릿에서는 무음 모드를 해제하면 은은한 물방울 소리가 들립니다. 키보드: Space / F 뒤집기, 1–3 색상 변경, M 음소거.",
     "shareText": "오일 물방울 시계 — 투명한 아크릴 블록을 180° 뒤집으며 보석 같은 오일 방울의 흐름을 감상해 보세요."
   },
@@ -333,7 +333,7 @@ const messages = {
     "fullscreenEnter": "Pantalla completa",
     "fullscreenExit": "Salir de pantalla completa",
     "guideTitle": "Cómo interactuar",
-    "guideBody": "Arrastra el bloque acrílico arriba o abajo (o tócalo dos veces) para voltearlo 180° en cualquier instante y ver cómo las gotas de aceite se estiran, caen por las rampas y se fusionan. Toca el fondo vacío para mostrar u ocultar la barra superior.",
+    "guideBody": "Arrastra el bloque acrílico arriba o abajo (o tócalo dos veces) para voltearlo 180° en cualquier instante y ver cómo las gotas de aceite se estiran, caen por las rampas y se fusionan. También puedes importar una foto real como fondo desde este menú (o arrastrar y pegar una imagen), ajustar el encuadre sobre tu mesa y el desenfoque, y bloquearlo. Toca el fondo vacío para mostrar u ocultar la barra superior.",
     "audioHint": "En móviles y tabletas, desactiva el modo silencio para oír las gotas. Teclas: Espacio o F girar, 1–3 colores, M sonido.",
     "shareText": "Gotas de Aceite — gira un bloque acrílico cristalino 180° y observa gotas traslúcidas deslizarse en calma."
   },
@@ -389,7 +389,7 @@ const messages = {
     "fullscreenEnter": "Tela cheia",
     "fullscreenExit": "Sair da tela cheia",
     "guideTitle": "Como interagir",
-    "guideBody": "Arraste o bloco acrílico para cima ou para baixo (ou toque duas vezes) para girá-lo 180° a qualquer momento e observar as gotas viscosas se esticarem, deslizarem pelas rampas e se fundirem. Toque no fundo vazio para mostrar ou ocultar a barra superior.",
+    "guideBody": "Arraste o bloco acrílico para cima ou para baixo (ou toque duas vezes) para girá-lo 180° a qualquer momento e observar as gotas viscosas se esticarem, deslizarem pelas rampas e se fundirem. Você também pode importar uma foto real como fundo neste menu (ou arrastar e colar uma imagem), alinhar o enquadramento à mesa com desfoque de profundidade e bloquear. Toque no fundo vazio para mostrar ou ocultar a barra superior.",
     "audioHint": "No celular ou tablet, desative o modo silencioso para ouvir a ressonância suave das gotas. Teclas: Espaço ou F virar, 1–3 cores, M som.",
     "shareText": "Ampulheta de Óleo — vire um bloco acrílico cristalino em 180° e relaxe com o fluxo das gotas translúcidas."
   },
@@ -445,7 +445,7 @@ const messages = {
     "fullscreenEnter": "Plein écran",
     "fullscreenExit": "Quitter le plein écran",
     "guideTitle": "Comment manipuler",
-    "guideBody": "Faites glisser le bloc acrylique vers le haut ou le bas (ou touchez-le deux fois) pour le retourner à 180° à tout instant et voir les gouttes d’huile s’étirer, glisser sur les rampes et fusionner. Touchez le fond pour afficher ou masquer la barre supérieure.",
+    "guideBody": "Faites glisser le bloc acrylique vers le haut ou le bas (ou touchez-le deux fois) pour le retourner à 180° à tout instant et voir les gouttes d’huile s’étirer, glisser sur les rampes et fusionner. Vous pouvez aussi importer une photo réelle en arrière-plan depuis ce menu (ou glisser-déposer / coller une image), ajuster le cadrage sur votre bureau et le flou de profondeur, puis verrouiller. Touchez le fond pour afficher ou masquer la barre supérieure.",
     "audioHint": "Sur mobile, désactivez le mode silencieux pour entendre la résonance des gouttes. Clavier : Espace ou F retourner, 1–3 couleurs, M son.",
     "shareText": "Sablier Liquide — retournez un bloc acrylique cristallin à 180° et contemplez les gouttes d’huile translucides."
   },
@@ -501,7 +501,7 @@ const messages = {
     "fullscreenEnter": "Vollbild",
     "fullscreenExit": "Vollbild beenden",
     "guideTitle": "Bedienung",
-    "guideBody": "Ziehe den Acrylblock nach oben oder unten (oder doppeltippe ihn), um ihn jederzeit um 180° zu wenden – selbst mitten im Fall – und beobachte, wie sich Öltropfen dehnen, über die Rampen gleiten und verschmelzen. Ein Tipp ins Leere blendet die Kopfleiste ein oder aus.",
+    "guideBody": "Ziehe den Acrylblock nach oben oder unten (oder doppeltippe ihn), um ihn jederzeit um 180° zu wenden – selbst mitten im Fall – und beobachte, wie sich Öltropfen dehnen, über die Rampen gleiten und verschmelzen. In diesem Menü kannst du zudem ein echtes Foto als Hintergrund importieren (auch per Drag-and-drop oder Einfügen), Bildausschnitt sowie Tiefenunschärfe am Tisch ausrichten und sperren. Ein Tipp ins Leere blendet die Kopfleiste ein oder aus.",
     "audioHint": "Auf Smartphones den Stummmodus ausschalten, um den sanften Tropfenklang zu hören. Tasten: Leertaste / F wenden, 1–3 Farben, M Ton.",
     "shareText": "Öltropfenuhr — wende einen glasklaren Acrylblock um 180° und beobachte leuchtende Öltropfen im Fluss."
   },
@@ -557,7 +557,7 @@ const messages = {
     "fullscreenEnter": "Schermo intero",
     "fullscreenExit": "Esci da schermo intero",
     "guideTitle": "Come interagire",
-    "guideBody": "Trascina il blocco acrilico in alto o in basso (o toccalo due volte) per capovolgerlo di 180° in qualsiasi momento e osservare le gocce d’olio allungarsi, scivolare lungo le rampe e fondersi. Tocca lo sfondo vuoto per mostrare o nascondere la barra superiore.",
+    "guideBody": "Trascina il blocco acrilico in alto o in basso (o toccalo due volte) per capovolgerlo di 180° in qualsiasi momento e osservare le gocce d’olio allungarsi, scivolare lungo le rampe e fondersi. Da questo menu puoi anche importare una foto reale come sfondo (o trascinare e incollare un’immagine), regolare l’inquadratura sul tavolo e la sfocatura, quindi bloccarla. Tocca lo sfondo vuoto per mostrare o nascondere la barra superiore.",
     "audioHint": "Su telefono o tablet disattiva il silenzioso per udire la risonanza delle gocce. Tasti: Spazio o F capovolgi, 1–3 colori, M audio.",
     "shareText": "Clessidra Liquida — capovolgi un blocco acrilico cristallino di 180° e osserva le gocce d’olio traslucide scivolare."
   },
@@ -613,7 +613,7 @@ const messages = {
     "fullscreenEnter": "Полный экран",
     "fullscreenExit": "Выйти из полного экрана",
     "guideTitle": "Как взаимодействовать",
-    "guideBody": "Потяните акриловый блок вверх или вниз (либо дважды коснитесь его), чтобы в любой момент перевернуть на 180° и наблюдать, как вязкие капли масла вытягиваются, скользят по горкам и сливаются. Касание фона скрывает или возвращает верхнюю панель.",
+    "guideBody": "Потяните акриловый блок вверх или вниз (либо дважды коснитесь его), чтобы в любой момент перевернуть на 180° и наблюдать, как вязкие капли масла вытягиваются, скользят по горкам и сливаются. В этом меню также можно загрузить реальное фото в качестве фона (поддерживаются перетаскивание и вставка), выровнять композицию по столу, настроить размытие глубины и закрепить. Касание фона скрывает или возвращает верхнюю панель.",
     "audioHint": "На телефоне отключите беззвучный режим, чтобы слышать мягкий звук капель. Клавиши: Пробел или F переворот, 1–3 цвета, M звук.",
     "shareText": "Жидкие капли — переверните прозрачный акриловый блок на 180° и наблюдайте за плавным течением капель масла."
   },
@@ -669,7 +669,7 @@ const messages = {
     "fullscreenEnter": "Tam ekran",
     "fullscreenExit": "Tam ekrandan çık",
     "guideTitle": "Nasıl kullanılır",
-    "guideBody": "Akrilik bloğu yukarı veya aşağı sürükleyerek (ya da çift dokunarak) istediğiniz an 180° çevirin; yoğun yağ damlalarının uzayarak kopmasını, rampalardan kaymasını ve birleşmesini izleyin. Üst çubuğu göstermek veya gizlemek için boş alana dokunun.",
+    "guideBody": "Akrilik bloğu yukarı veya aşağı sürükleyerek (ya da çift dokunarak) istediğiniz an 180° çevirin; yoğun yağ damlalarının uzayarak kopmasını, rampalardan kaymasını ve birleşmesini izleyin. Ayrıca bu menüden gerçek bir fotoğrafı arka plan olarak içe aktarabilir (sürükleyip bırakma veya yapıştırma desteklenir), masa hizasını ve alan derinliği bulanıklığını ayarlayıp kilitleyebilirsiniz. Üst çubuğu göstermek veya gizlemek için boş alana dokunun.",
     "audioHint": "Telefon ve tablette yumuşak damla sesini duymak için sessiz modu kapatın. Tuşlar: Boşluk / F çevir, 1–3 renk, M ses.",
     "shareText": "Sıvı Damla Saati — kristal netliğinde akrilik bloğu 180° çevirin ve mücevher gibi yağ damlalarının akışını izleyin."
   },
@@ -725,7 +725,7 @@ const messages = {
     "fullscreenEnter": "ملء الشاشة",
     "fullscreenExit": "إنهاء ملء الشاشة",
     "guideTitle": "طريقة التفاعل",
-    "guideBody": "اسحب قالب الأكريليك لأعلى أو لأسفل (أو انقر عليه مرتين) لقلبه ١٨٠° في أي لحظة ومشاهدة قطرات الزيت وهي تتمدد وتنزلق عبر المنحدرات وتندمج بهدوء. المس الخلفية الفارغة لإظهار الشريط العلوي أو إخفائه.",
+    "guideBody": "اسحب قالب الأكريليك لأعلى أو لأسفل (أو انقر عليه مرتين) لقلبه ١٨٠° في أي لحظة ومشاهدة قطرات الزيت وهي تتمدد وتنزلق عبر المنحدرات وتندمج بهدوء. يمكنك أيضًا استيراد صورة حقيقية كخلفية من هذه القائمة (أو سحب صورة وإفلاتها أو لصقها)، وضبط التموضع على المكتب وعزل الخلفية ثم قفله. المس الخلفية الفارغة لإظهار الشريط العلوي أو إخفائه.",
     "audioHint": "على الهاتف أو الجهاز اللوحي، أوقف الوضع الصامت لسماع رنين القطرات. المفاتيح: المسافة أو F للقلب، 1–3 للألوان، M للصوت.",
     "shareText": "قطرات الزيت — اقلب قالب الأكريليك الشفاف ١٨٠° وتأمل انسياب قطرات الزيت المضيئة."
   },
@@ -781,7 +781,7 @@ const messages = {
     "fullscreenEnter": "फ़ुल स्क्रीन",
     "fullscreenExit": "फ़ुल स्क्रीन से बाहर",
     "guideTitle": "कैसे इस्तेमाल करें",
-    "guideBody": "एक्रिलिक ब्लॉक को ऊपर या नीचे खींचें (या डबल-टैप करें) और किसी भी पल 180° पलटकर तेल की चमकदार बूंदों को खिंचकर अलग होते, ढलानों पर फिसलते और मिलते देखें। शीर्ष बार दिखाने या छिपाने के लिए खाली जगह पर टैप करें।",
+    "guideBody": "एक्रिलिक ब्लॉक को ऊपर या नीचे खींचें (या डबल-टैप करें) और किसी भी पल 180° पलटकर तेल की चमकदार बूंदों को खिंचकर अलग होते, ढलानों पर फिसलते और मिलते देखें। आप इस मेन्यू से असली फ़ोटो को पृष्ठभूमि के रूप में आयात भी कर सकते हैं (ड्रैग-एंड-ड्रॉप या पेस्ट समर्थित), मेज़ के अनुसार फ़्रेम व गहराई का धुँधलापन मिलाकर लॉक कर सकते हैं। शीर्ष बार दिखाने या छिपाने के लिए खाली जगह पर टैप करें।",
     "audioHint": "फ़ोन और टैबलेट पर मधुर बूंद ध्वनि सुनने के लिए साइलेंट मोड बंद करें। कुंजियाँ: Space या F पलटें, 1–3 रंग, M ध्वनि।",
     "shareText": "ऑयल ड्रॉप टाइमर — पारदर्शी एक्रिलिक ब्लॉक को 180° पलटें और रत्न जैसी तेल की बूंदों का शांत प्रवाह देखें।"
   },
@@ -837,7 +837,7 @@ const messages = {
     "fullscreenEnter": "পূর্ণ স্ক্রিন",
     "fullscreenExit": "পূর্ণ স্ক্রিন বন্ধ করুন",
     "guideTitle": "কীভাবে ব্যবহার করবেন",
-    "guideBody": "অ্যাক্রিলিক ব্লকটি উপরে বা নিচে টেনে (অথবা ডাবল-ট্যাপ করে) যেকোনো মুহূর্তে ১৮০° উল্টে দিন এবং তেলের ফোঁটাগুলোর টান, ঢাল বেয়ে গড়িয়ে পড়া ও মিলে যাওয়া দেখুন। উপরের বার দেখাতে বা লুকাতে ফাঁকা জায়গায় ট্যাপ করুন।",
+    "guideBody": "অ্যাক্রিলিক ব্লকটি উপরে বা নিচে টেনে (অথবা ডাবল-ট্যাপ করে) যেকোনো মুহূর্তে ১৮০° উল্টে দিন এবং তেলের ফোঁটাগুলোর টান, ঢাল বেয়ে গড়িয়ে পড়া ও মিলে যাওয়া দেখুন। এই মেনু থেকে বাস্তব ছবি পটভূমি হিসেবে যোগ করতেও পারেন (ড্র্যাগ-অ্যান্ড-ড্রপ বা পেস্ট সমর্থিত), টেবিলের অবস্থান ও গভীরতার ঝাপসাভাব মিলিয়ে লক করতে পারেন। উপরের বার দেখাতে বা লুকাতে ফাঁকা জায়গায় ট্যাপ করুন।",
     "audioHint": "ফোন ও ট্যাবলেটে মৃদু ফোঁটার শব্দ শুনতে সাইলেন্ট মোড বন্ধ রাখুন। কী: Space বা F উল্টানো, 1–3 রঙ, M শব্দ।",
     "shareText": "তেল-জলের ফোঁটা — স্বচ্ছ অ্যাক্রিলিক ব্লক ১৮০° উল্টে রত্নের মতো তেলের ফোঁটার শান্ত প্রবাহ দেখুন।"
   },
@@ -893,7 +893,7 @@ const messages = {
     "fullscreenEnter": "Layar penuh",
     "fullscreenExit": "Keluar layar penuh",
     "guideTitle": "Cara berinteraksi",
-    "guideBody": "Seret balok akrilik ke atas atau bawah (atau ketuk dua kali) untuk membaliknya 180° kapan saja dan saksikan tetesan minyak meregang, meluncur di jalur miring, lalu menyatu. Ketuk ruang kosong untuk menampilkan atau menyembunyikan bilah atas.",
+    "guideBody": "Seret balok akrilik ke atas atau bawah (atau ketuk dua kali) untuk membaliknya 180° kapan saja dan saksikan tetesan minyak meregang, meluncur di jalur miring, lalu menyatu. Anda juga dapat mengimpor foto asli sebagai latar dari menu ini (mendukung seret-lepas atau tempel gambar), menyesuaikan komposisi meja dan blur kedalaman, lalu menguncinya. Ketuk ruang kosong untuk menampilkan atau menyembunyikan bilah atas.",
     "audioHint": "Di ponsel dan tablet, matikan mode senyap untuk mendengar resonansi tetesan. Tombol: Spasi / F balik, 1–3 warna, M suara.",
     "shareText": "Tetesan Minyak — balik balok akrilik bening 180° dan nikmati aliran tetesan minyak berkilau bak permata."
   },
@@ -949,7 +949,7 @@ const messages = {
     "fullscreenEnter": "Toàn màn hình",
     "fullscreenExit": "Thoát toàn màn hình",
     "guideTitle": "Cách tương tác",
-    "guideBody": "Kéo khối acrylic lên hoặc xuống (hoặc chạm đúp) để lật 180° bất cứ lúc nào và ngắm các giọt dầu kéo sợi, trượt dọc theo máng nghiêng rồi hòa vào nhau. Chạm vùng trống để hiện hoặc ẩn thanh trên cùng.",
+    "guideBody": "Kéo khối acrylic lên hoặc xuống (hoặc chạm đúp) để lật 180° bất cứ lúc nào và ngắm các giọt dầu kéo sợi, trượt dọc theo máng nghiêng rồi hòa vào nhau. Bạn cũng có thể nhập ảnh thật làm phông nền ngay trong trình đơn này (hỗ trợ kéo thả hoặc dán ảnh), căn chỉnh bố cục mặt bàn cùng độ mờ chiều sâu rồi khóa cố định. Chạm vùng trống để hiện hoặc ẩn thanh trên cùng.",
     "audioHint": "Trên điện thoại và máy tính bảng, hãy tắt chế độ im lặng để nghe tiếng giọt nước dịu êm. Phím: Space / F lật, 1–3 đổi màu, M âm thanh.",
     "shareText": "Đồng Hồ Giọt Dầu — lật khối acrylic trong suốt 180° và ngắm những giọt dầu lấp lánh trôi êm dịu."
   },
@@ -1005,7 +1005,7 @@ const messages = {
     "fullscreenEnter": "เต็มหน้าจอ",
     "fullscreenExit": "ออกจากเต็มหน้าจอ",
     "guideTitle": "วิธีเล่น",
-    "guideBody": "ลากบล็อกอะคริลิกขึ้นหรือลง (หรือแตะสองครั้ง) เพื่อพลิกกลับ 180° ได้ทุกเมื่อ แล้วชมหยดน้ำมันยืดตัว หยดลงมาไหลตามรางใสและรวมตัวกันอย่างนุ่มนวล แตะพื้นที่ว่างเพื่อแสดงหรือซ่อนแถบด้านบน",
+    "guideBody": "ลากบล็อกอะคริลิกขึ้นหรือลง (หรือแตะสองครั้ง) เพื่อพลิกกลับ 180° ได้ทุกเมื่อ แล้วชมหยดน้ำมันยืดตัว หยดลงมาไหลตามรางใสและรวมตัวกันอย่างนุ่มนวล คุณยังสามารถนำเข้าภาพถ่ายจริงเป็นพื้นหลังจากเมนูนี้ (รองรับการลากวางหรือวางรูปภาพ) ปรับจัดองค์ประกอบให้ตรงพื้นโต๊ะพร้อมความเบลอระยะชัดลึกแล้วล็อกไว้ได้ แตะพื้นที่ว่างเพื่อแสดงหรือซ่อนแถบด้านบน",
     "audioHint": "บนโทรศัพท์และแท็บเล็ต โปรดปิดโหมดเงียบเพื่อฟังเสียงหยดน้ำ ปุ่มลัด: Space / F พลิก, 1–3 เปลี่ยนสี, M เสียง",
     "shareText": "นาฬิกาหยดน้ำมัน — พลิกบล็อกอะคริลิกใส 180° ชมหยดน้ำมันสีอัญมณีไหลรินอย่างผ่อนคลาย"
   }
