@@ -90,9 +90,6 @@ html, body {
   visibility: hidden;
   transition: opacity .36s ease, visibility 0s linear .36s;
 }
-#chrome.is-immersive * {
-  pointer-events: none !important;
-}
 
 .brand-cluster {
   display: flex;
@@ -514,6 +511,7 @@ pre { white-space: pre-wrap; overflow-wrap: anywhere; }
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
     scroll-behavior: auto !important;
   }
 }

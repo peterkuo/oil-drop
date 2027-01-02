@@ -756,6 +756,34 @@
   const themeStorageKey = 'oil-drop.theme';
 
   const stage = el('stage');
+  let __swGLCache = null;
+  let __swPaceId = 0;
+  function __isSwGL() {
+    if (__swGLCache !== null) return __swGLCache;
+    try {
+      const c = document.createElement('canvas');
+      const g = c.getContext('webgl2') || c.getContext('webgl');
+      if (!g) { __swGLCache = true; return true; }
+      const dbg = g.getExtension('WEBGL_debug_renderer_info');
+      const r = String((dbg && g.getParameter(dbg.UNMASKED_RENDERER_WEBGL)) || g.getParameter(g.RENDERER) || '');
+      const lose = g.getExtension('WEBGL_lose_context');
+      if (lose) lose.loseContext();
+      __swGLCache = /swiftshader|subzero|llvmpipe|software|basic render|warp/i.test(r);
+    } catch { __swGLCache = false; }
+    return __swGLCache;
+  }
+  function __scheduleNextTick(fn) {
+    if (__isSwGL()) {
+      if (!__swPaceId) {
+        __swPaceId = setTimeout(() => {
+          __swPaceId = 0;
+          if (!document.hidden && document.visibilityState !== 'hidden' && !rafId) rafId = requestAnimationFrame(fn);
+        }, 28);
+      }
+      return 0;
+    }
+    return requestAnimationFrame(fn);
+  }
   const chrome = el('chrome');
   const language = el('language');
   const dialog = el('helpDialog');
@@ -937,8 +965,10 @@
       if (canAutoHideChrome()) chrome.classList.add('is-immersive');
     }, delayMs);
   }
+  let stageWakeSuppressUntil = 0;
   function wakeChrome(delayMs = 3200) {
     if (backdrop && backdrop.isFraming()) return;
+    if (chrome.classList.contains('is-immersive')) stageWakeSuppressUntil = performance.now() + 140;
     chrome.classList.remove('is-immersive');
     scheduleChromeHide(delayMs);
   }
@@ -955,13 +985,20 @@
   const helpBtn = el('help');
   helpBtn.addEventListener('pointerdown', () => {
     helpOpenedByPointer = true;
+    helpBtn.dataset.pointerOpen = '1';
+    clearTimeout(chromeTimer);
+    chrome.classList.remove('is-immersive');
   });
   helpBtn.addEventListener('keydown', event => {
     if (event.key === 'Enter' || event.key === ' ') {
       helpOpenedByPointer = false;
     }
   });
-  helpBtn.onclick = () => {
+  helpBtn.onclick = e => {
+    if (e && e.detail > 0 && helpBtn.dataset.pointerOpen !== '1' && performance.now() < stageWakeSuppressUntil) {
+      return;
+    }
+    delete helpBtn.dataset.pointerOpen;
     clearTimeout(chromeTimer);
     chrome.classList.remove('is-immersive');
     dialog.showModal();
@@ -2233,7 +2270,7 @@
     viewHeight = Math.max(1, Math.round(rect.height || window.innerHeight || 1));
 
     // Strictly enforce DPR <= 2 and canvas total pixels <= 4.2 MP (well within <= 8.0 MP limit)
-    const rawDpr = Math.min(window.devicePixelRatio || 1, 2);
+    const rawDpr = __isSwGL() ? Math.min(1, 960 / Math.max(1, viewWidth, viewHeight)) : Math.min(window.devicePixelRatio || 1, 2);
     const maxPixels = 4_200_000;
     const area = viewWidth * viewHeight;
     pixelRatio = area * rawDpr * rawDpr > maxPixels ? Math.sqrt(maxPixels / area) : rawDpr;
@@ -2493,7 +2530,7 @@
     drawScene();
 
     if (isMotionActive()) {
-      rafId = requestAnimationFrame(tick);
+      rafId = __scheduleNextTick(tick);
     } else {
       lastFrameMs = 0;
       releaseWakeLock();
